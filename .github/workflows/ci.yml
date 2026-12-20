@@ -1,4 +1,3 @@
-
 name: CI - API Testing Playwright
 
 on:
@@ -31,7 +30,7 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run API tests
-        run: npx playwright testt
+        run: npx playwright test
 
       - name: Upload Playwright report
         if: always()
