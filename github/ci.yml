@@ -31,7 +31,7 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run API tests
-        run: npx playwright test
+        run: npx playwright testt
 
       - name: Upload Playwright report
         if: always()
