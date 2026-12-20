@@ -29,6 +29,9 @@ jobs:
       - name: Install Playwright browsers
         run: npx playwright install --with-deps
 
+      - name: Build API
+        run: npm run build
+
       - name: Run API tests
         run: npx playwright test
 
