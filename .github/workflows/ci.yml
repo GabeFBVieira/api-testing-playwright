@@ -33,7 +33,7 @@ jobs:
         run: npm run build
 
       - name: Run API tests
-        run: npx playwright test
+        run: npx playwright ttest
 
       - name: Upload Playwright report
         if: always()
